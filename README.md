@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou o João Vitor 👋
 
-<!--
-**joaovitor1407/joaovitor1407** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação na Unileste (Coronel Fabriciano), entrando no 5º período, e em busca da minha primeira oportunidade na TI — estágio fullstack remoto ou híbrido na região de Ipatinga/MG.
 
-Here are some ideas to get you started:
+## 🛠️ O que eu estudo e uso
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Backend:** TypeScript, Node.js, Express, GraphQL, APIs REST
+- **Banco de dados:** PostgreSQL, SQL, TypeORM
+- **Frontend:** JavaScript, HTML5 e React/Vite (em aprendizado)
+- **Outros:** Java (POO), Git e Docker (básico)
+
+## 🚀 Projeto em destaque
+
+**Sistema de Agendamento de Futevôlei** — backend completo e rodando, com cadastro de clientes, gestão de quadras e agendamentos, schemas/queries/mutations em GraphQL, modelagem em PostgreSQL com TypeORM e validações para evitar conflitos de horário. O frontend em React está em construção.
+
+## 📫 Contato
+
+- LinkedIn: [linkedin.com/in/joãovitorpmendes](https://www.linkedin.com/in/jo%C3%A3ovitorpmendes)
+- Ipatinga, MG · Inglês avançado
